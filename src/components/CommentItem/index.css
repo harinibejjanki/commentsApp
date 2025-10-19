@@ -1,0 +1,88 @@
+.amber {
+  background-color: #f59e0b;
+}
+
+.blue {
+  background-color: #0b69ff;
+}
+
+.orange {
+  background-color: #f97316;
+}
+
+.emerald {
+  background-color: #10b981;
+}
+
+.teal {
+  background-color: #14b8a6;
+}
+
+.red {
+  background-color: #b91c1c;
+}
+
+.light-blue {
+  background-color: #0ea5e9;
+}
+
+/* Write your CSS here */
+.comment-item {
+  border-bottom: 1px solid #cbd2d9;
+  padding: 15px 0;
+}
+
+.comment-header {
+  display: flex;
+  align-items: center;
+}
+
+.initial {
+  background-color: #0284c7;
+  color: white;
+  font-weight: bold;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;
+}
+
+.username {
+  font-weight: bold;
+  margin: 0;
+}
+
+.date {
+  font-size: 12px;
+  color: #64748b;
+}
+
+.comment-text {
+  margin: 10px 0;
+}
+
+.comment-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.button {
+  background: none;
+  border: none;
+  color: #0284c7;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.liked {
+  color: #0b69ff;
+}
+
+.icon {
+  width: 20px;
+  margin-right: 6px;
+}
